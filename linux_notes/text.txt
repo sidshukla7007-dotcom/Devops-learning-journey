@@ -1,0 +1,107 @@
+    1  git config --global user.name "sidshukla7007-dotcom"
+    2  git config --global user.email "sidshukla7007@gmail.com"
+    3  git config --list
+    4  cd github
+    5  nano text.html
+    6  ls
+    7  git init
+    8  git add text.html
+    9  git commit -m "homepage"
+   10  git branch -M main
+   11  git remote add origin https://github.com/sidshukla7007-dotcom/devops1.git
+   12  git push -u origin main
+   13  git status
+   14  nano text.html
+   15  git status
+   16  git add text.html
+   17  git add
+   18  git add .
+   19  git commit -m "updated"
+   20  git push
+   21  git status
+   22  git config --global core.autocrlf true
+   23  git config --global core.autocrlf
+   24  git diff
+   25  nano text.html
+   26  git status
+   27  git diff
+   28  git add .
+   29  git commit -m "new"
+   30  git push
+   31  git status
+   32  git checkout -b feature
+   33  git branch
+   34  nano text.html
+   35  git checkout main
+   36  git checkout -b feature
+   37  git checkout feature
+   38  nano text.html
+   39  git add .
+   40  git commit -m "html"
+   41  git diff
+   42  git status
+   43  git push
+   44  git branch
+   45  git checkout main
+   46  git diff
+   47  git merge feature
+   48  git push
+   49  git branch -d feature
+   50  git status
+   51  git diff
+   52  git commit -m "devops 1 day"
+   53  git push
+   54  git status
+   55  pwd
+   56  mkdir qa-devops-journey
+   57  cd qa-devops-journey
+   58  git init
+   59  mkdir linux_notes
+   60  mkdir postman_collections scripts screenshots
+   61  ls
+   62  touch README.md
+   63  touch linux_notes/basic_commands.md
+   64  touch scripts/health.sh
+   65  tree
+   66  sudo apt install tree
+   67  tree
+   68  tree
+   69  pacman -S tree
+   70  find .
+   71  nano README.md
+   72  git status
+   73  git add .
+   74  git status
+   75  git commit -m "Initial QA DevOps setup"
+   76  git log
+   77  git log --oneline
+   78  git checkout -b feature-linux-notes
+   79  git branch
+   80  find .
+   81  nano linux_notes/basic_commands.md
+   82  git add .
+   83  git commit -m "Added Linux basic notes"
+   84  git log
+   85  git log --oneline
+   86  git checkout main
+   87  git checkout master
+   88  git merge feature-linux-notes
+   89  git remote add origin https://github.com/sidshukla7007-dotcom/Devops-learning-journey.git
+   90  git push _u origin main
+   91  git push -u origin main
+   92  git branch -M main
+   93  git push -u origin main
+   94  git status
+   95  git log
+   96  pwd
+   97  ls
+   98  ls -la
+   99  cd linux_notes
+  100  touch test.txt
+  101  mkdir demo
+  102  cp test.txt copy.txt
+  103  mv copy.txt renamed.txt
+  104  rm renamed.txt
+  105  rm -r demo
+  106  history
+  107  history > text.txt

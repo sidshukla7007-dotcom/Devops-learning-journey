@@ -1,0 +1,20 @@
+   91  git push -u origin main
+   92  git branch -M main
+   93  git push -u origin main
+   94  git status
+   95  git log
+   96  pwd
+   97  ls
+   98  ls -la
+   99  cd linux_notes
+  100  touch test.txt
+  101  mkdir demo
+  102  cp test.txt copy.txt
+  103  mv copy.txt renamed.txt
+  104  rm renamed.txt
+  105  rm -r demo
+  106  history
+  107  history > text.txt
+  108  cat text.txt
+  109  less text.txt
+  110  history 20 > history.txt
